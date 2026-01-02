@@ -1,5 +1,4 @@
 ﻿using CommunityToolkit.Maui.Alerts;
-using FirebaseAdmin.Auth;
 using System.Diagnostics;
 using System.Globalization;
 using VermutRaterApp.Helpers;

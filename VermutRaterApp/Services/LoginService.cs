@@ -1,5 +1,4 @@
 using CommunityToolkit.Maui.Alerts;
-using FirebaseAdmin.Auth;
 using Microsoft.Maui.ApplicationModel;
 using Microsoft.Maui.Controls.Shapes;
 using Microsoft.Maui.Storage;
@@ -14,7 +13,6 @@ using VermutRaterApp.Resources.Strings;
 using Microsoft.Maui.ApplicationModel;
 using Microsoft.Maui.Devices.Sensors;
 using VermutRaterApp.Views;
-using static Android.Graphics.ImageDecoder;
 using System.Net.Http;             
 using System.Linq;                 
 using System.Collections.Generic;

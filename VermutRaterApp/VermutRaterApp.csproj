@@ -3,7 +3,7 @@
 	<!-- BLOQUE GLOBAL -->
 	<PropertyGroup>
 		<!-- Sólo Android en este proyecto -->
-		<TargetFrameworks>net9.0-android</TargetFrameworks>
+		<TargetFrameworks>net9.0-android;net9.0-ios</TargetFrameworks>
 
 		<OutputType>Exe</OutputType>
 		<UseMaui>true</UseMaui>
@@ -14,8 +14,8 @@
 		<!-- App details -->
 		<ApplicationTitle>Vermupedia</ApplicationTitle>
 		<ApplicationId>com.companyname.Vermupedia</ApplicationId>
-		<ApplicationDisplayVersion>2.7.0</ApplicationDisplayVersion>
-		<ApplicationVersion>11</ApplicationVersion>
+		<ApplicationDisplayVersion>2.7.1</ApplicationDisplayVersion>
+		<ApplicationVersion>12</ApplicationVersion>
 
 		<!-- ANDROID / Play Console -->
 		<AndroidPackageFormat>aab</AndroidPackageFormat>
@@ -43,7 +43,7 @@
 
 		<!-- Plataformas no-Android (desactivadas) -->
 		<WindowsPackageType>None</WindowsPackageType>
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">13.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst'">15.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">24.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
@@ -84,7 +84,7 @@
 		<!-- Paquetes -->
 		<PackageReference Include="CommunityToolkit.Maui" Version="11.2.0" />
 		<PackageReference Include="CommunityToolkit.Maui.MediaElement" Version="6.0.2" />
-		<PackageReference Include="FirebaseAdmin" Version="3.3.0" />
+		<PackageReference Include="FirebaseAdmin" Version="3.*" Condition="'$(TargetFramework)'=='net9.0-android'" />
 		<PackageReference Include="FirebaseDatabase.net" Version="5.0.0" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="9.0.0" />
